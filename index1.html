@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<br lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>IPL Mega Auction 2025 🏏</title>
+    <link rel="stylesheet" href="style1.css" />
+</head>
+
+<body>
+    <div class="container">
+        <h1>IPL Mega Auction</h1>
+        <br></br>
+        <div class="main-grid">
+            <div>
+                <div class="current-player" id="selected-player">
+                    <div>No player selected</div>
+                </div>
+                <div class="bid-controls">
+                    <svg width="64" height="64" viewBox="0 0 36 36">
+                        <path id="timerPath" class="timer-circle" fill="none" stroke="#4caf50" stroke-width="3"
+                            d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" />
+                        <text id="time" x="18" y="21" text-anchor="middle" fill="#fff" font-size="12">--</text>
+                    </svg>
+                    <input id="bid-amount" type="number" placeholder="Enter bid amount">
+                    <select id="team-select">
+                        <option value="">Select Team</option>
+                        <option value="CSK">CSK</option>
+                        <option value="MI">MI</option>
+                        <option value="RCB">RCB</option>
+                        <option value="KKR">KKR</option>
+                        <option value="GT">GT</option>
+                        <option value="SRH">SRH</option>
+                        <option value="LSG">LSG</option>
+                        <option value="DC">DC</option>
+                    </select>
+                    <button id="bid-btn">Place Bid</button>
+                </div>
+            </div>
+         
+                <center> <div class="team-balances">
+               <h2 class="text-xl font-semibold mb-4">Team Balances</h2>
+                    <ul id="team-balances"></ul>
+                </div></center>
+    </div>
+    <center>
+        <div class="sold-list">
+            <h2 class="text-xl font-semibold mb-4">Sold Players</h2>
+            <ul id="sold-list"></ul>
+        </div>
+    </center>
+  
+    <div class="players-section">
+    <h1 class="text-xl font-semibold mb-4">Select Your Team</h1>
+    <div class="players-grid" id="players-container"></div>
+    </div>
+    </div>
+    <script src="script1.js"></script>
+
+</body>
+<br><br></br></br>
+<footer class="footer">
+    <p>IPL Auction 2025 | <a href="https://github.com/" target="_blank">GitHub</a></p>
+</footer>
+</html>
